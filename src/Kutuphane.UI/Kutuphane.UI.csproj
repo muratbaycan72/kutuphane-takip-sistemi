@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Kutuphane.Core\Kutuphane.Core.csproj" />
+    <ProjectReference Include="..\Kutuphane.Data\Kutuphane.Data.csproj" />
+    <ProjectReference Include="..\Kutuphane.Business\Kutuphane.Business.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Win.Charts" Version="26.1.5" />
+    <PackageReference Include="DevExpress.Win.Grid" Version="26.1.5" />
+    <PackageReference Include="DevExpress.Win.Navigation" Version="26.1.5" />
+    <PackageReference Include="DevExpress.Win.Printing" Version="26.1.5" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Include="System.IO" />
+  </ItemGroup>
+
+</Project>
