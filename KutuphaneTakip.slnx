@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kutuphane.Business/Kutuphane.Business.csproj" />
+    <Project Path="src/Kutuphane.Core/Kutuphane.Core.csproj" />
+    <Project Path="src/Kutuphane.Data/Kutuphane.Data.csproj" />
+    <Project Path="src/Kutuphane.UI/Kutuphane.UI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Kutuphane.Tests/Kutuphane.Tests.csproj" />
+  </Folder>
+</Solution>
