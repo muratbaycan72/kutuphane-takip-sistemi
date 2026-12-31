@@ -52,6 +52,21 @@ Veritabanı ilk açılışta uygulamanın çıktı klasöründe `kutuphane.db` a
 
 ![ER şeması](docs/er-semasi.png)
 
+## Rapor ve diyagramlar
+
+- [Proje raporu (PDF)](docs/Proje-Raporu.pdf)
+- [UML ve Gantt diyagramları](docs/diyagramlar)
+
+## Kurulum programı
+
+DevExpress deneme lisansı dağıtıma izin vermediği için hazır kurulum dosyası depoda yoktur. Kendi bilgisayarınızda üretmek için (.NET 10 SDK gerekir):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File setup-olustur.ps1
+```
+
+Sonuç: `teslim/KutuphaneTakip-Setup.exe`
+
 ## Yapay zeka kullanımı
 
 - **Uygulama içinde:** ML.NET matris ayrıştırma ile kitap önerisi.

@@ -493,3 +493,6 @@ DevExpress_License.txt
 docs/Rapor*.docx
 docs/Rapor*.pdf
 ~$*
+
+# Teslim dosyalari: ogrenci numarali rapor ve kurulum programi
+teslim/
